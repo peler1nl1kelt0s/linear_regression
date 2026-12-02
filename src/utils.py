@@ -1,9 +1,9 @@
 import json
 
-def read_parameters():
+def read_json(path):
     try:
-        with open("parameters.json", "r") as file:
-            parameters = json.load(file)
-            return parameters
+        with open(path, "r") as file:
+            data = json.load(file)
+            return data
     except FileNotFoundError:
         print("FIle not found")
